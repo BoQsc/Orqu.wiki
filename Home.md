@@ -4,7 +4,7 @@ Welcome to the Orqu wiki!
   * graphics content adjusted and included with Creative Commons license
 
 
-## Technologies used in this Project
+## Technologies involved in this Project
 Orqu is considered to be written only in HTML markup, CSS Sheets and JavaScript language specification boundaries. 
 
 ### Hypertext Markup Language
