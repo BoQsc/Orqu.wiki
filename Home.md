@@ -25,6 +25,8 @@ https://www.w3.org/TR/css-syntax-3/#syntax-description
 * Style sheet  
      A set of statements that specify presentation of a document. (https://www.w3.org/TR/CSS2/conform.html#defs)
 
+### ECMAScript
+ECMAScript is an object-oriented programming language for performing computations and manipulating computational objects within a host environment. ECMAScript is based on several originating technologies, the most well-known being JavaScript (Netscape) and JScript (Microsoft). It is best known as the language embedded in web browsers but has also been widely adopted for server and embedded applications. (https://www.ecma-international.org/ecma-262/9.0/index.html#sec-overview)
 
 ## What Orqu is not:
 * A Text-based game, as the game itself contains bitmap or/and vector graphics.
