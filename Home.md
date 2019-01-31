@@ -5,6 +5,7 @@ Orqu is considered to be written only in HTML markup, CSS Sheets and JavaScript 
   * graphics content adjusted and included with Creative Commons license
 
 
+## Technologies used in this Project
 
 * Style sheet  
      A set of statements that specify presentation of a document. (https://www.w3.org/TR/CSS2/conform.html#defs)
