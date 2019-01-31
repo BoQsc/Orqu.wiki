@@ -11,6 +11,6 @@ Orqu is considered to be written only in HTML markup, CSS Sheets and JavaScript 
      A set of statements that specify presentation of a document. (https://www.w3.org/TR/CSS2/conform.html#defs)
 
 
-### What Orqu is not:
+## What Orqu is not:
 * A Text-based game, as the game itself contains bitmap or/and vector graphics.
   > A text game or text-based game is a video game that uses text characters instead of bitmap or vector graphics. Text-based games were a popular form of interactive fiction in the 1980s. (https://en.wikipedia.org/wiki/Text-based_game)
