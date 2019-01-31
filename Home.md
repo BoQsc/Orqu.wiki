@@ -2,6 +2,7 @@ Welcome to the Orqu wiki!
 
 * with the help of [Basic Fantasy content](https://www.basicfantasy.org/)
   * graphics content adjusted and included with Creative Commons license
+  * Some art comes from http://www.clker.com/ 
 
 
 ## Technologies involved in this Project
