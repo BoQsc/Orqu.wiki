@@ -11,6 +11,7 @@ Orqu is considered to be written only in HTML markup, CSS Sheets and JavaScript 
 HTML is the World Wide Web’s core markup language. Originally, HTML was primarily designed as a language for semantically describing scientific documents. Its general design, however, has enabled it to be adapted, over the subsequent years, to describe a number of other types of documents and even applications. (https://www.w3.org/TR/html/introduction.html#background)
 
 ### Cascading Style Sheets
+CSS is a style sheet language that allows authors and users to attach style (e.g., fonts and spacing) to structured documents (e.g., HTML documents and XML applications). By separating the presentation style of documents from the content of documents, simplifies Web authoring and site maintenance. (https://www.w3.org/TR/CSS2/)
 
 #### CSS specifications has been modularised.
 https://www.w3.org/TR/CSS/#css
