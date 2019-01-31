@@ -1,11 +1,11 @@
 Welcome to the Orqu wiki!
 
-Orqu is considered to be written only in HTML markup, CSS Sheets and JavaScript language specification boundaries. 
 * with the help of [Basic Fantasy content](https://www.basicfantasy.org/)
   * graphics content adjusted and included with Creative Commons license
 
 
 ## Technologies used in this Project
+Orqu is considered to be written only in HTML markup, CSS Sheets and JavaScript language specification boundaries. 
 
 * Style sheet  
      A set of statements that specify presentation of a document. (https://www.w3.org/TR/CSS2/conform.html#defs)
