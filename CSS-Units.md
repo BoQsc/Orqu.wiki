@@ -1,3 +1,6 @@
+ <meter value="2" min="0" max="10">2 out of 10</meter><br>
+<meter value="0.6">60%</meter> 
+
 ## em  `font size of the parent container`
 ### There is no container that do not have font size.  
 Every browser sets `font-size` by default for HTML elements.  
@@ -6,7 +9,7 @@ On **Firefox** `<body>` element by default have `font-size: 16px`
 Any element: `<div>`, `<p>`... that is inside `<body>`  
 **1 em** is equal to 16px  
 **2 em** is equal to 32px
-<meter value="2" min="0" max="10">tes t</meter>
+
 
 1em is equal to that size.
 ```html
